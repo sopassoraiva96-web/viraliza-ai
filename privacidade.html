@@ -32,46 +32,65 @@ footer{color:var(--muted);font-size:.85rem;margin-top:24px;text-align:center}
 <body>
 <main>
 <h1>Política de Privacidade</h1>
-<p class="sub">Viraliza AI — última atualização: 24 de novembro de 2026</p>
+<p class="sub">Viraliza AI — última atualização: 30 de novembro de 2026</p>
 
 <section>
 <h2>O que é o Viraliza AI</h2>
 <p>O Viraliza AI é um programa que roda no computador da própria pessoa que grava suas lives/vídeos.
 Ele ajuda a cortar, editar e publicar vídeos curtos nas redes sociais do próprio usuário (YouTube,
-TikTok e outras). Não existe um servidor central: tudo roda localmente, no PC de quem usa.</p>
+TikTok, Instagram e Facebook). Não existe um servidor central processando o vídeo: a edição e o
+armazenamento permanente rodam localmente, no PC de quem usa.</p>
 </section>
 
 <section>
 <h2>Quais dados o app acessa</h2>
 <ul>
 <li>Vídeos e imagens que a própria pessoa escolhe editar, guardados no computador dela.</li>
-<li>Quando a pessoa conecta uma conta (YouTube, TikTok), o app recebe um token de autorização
-(OAuth) só para publicar os vídeos que ela mesma escolher, na própria conta dela.</li>
+<li>Quando a pessoa conecta uma conta (YouTube, TikTok, Instagram, Facebook), o app recebe um
+token de autorização (OAuth) só para publicar os vídeos que ela mesma escolher, na própria conta
+dela.</li>
 <li>Informações básicas de perfil da conta conectada (nome do canal/usuário), usadas só para
 mostrar na tela de quem está conectado.</li>
+<li>Se a pessoa tiver uma assinatura do Viraliza AI: e-mail de login e status do plano (ativo,
+plano, data de validade), usados só para liberar os recursos daquele plano.</li>
 </ul>
 </section>
 
 <section>
 <h2>Onde esses dados ficam guardados</h2>
-<p>Tudo fica salvo só no computador da pessoa que usa o programa, em arquivos locais. Nada é
-enviado para servidores nossos — o Viraliza AI não tem servidor próprio guardando esses dados.
-As chamadas às APIs (YouTube, TikTok) saem direto do computador do usuário para o Google/TikTok.</p>
+<p>Os vídeos, imagens e tokens de conexão ficam salvos só no computador da pessoa que usa o
+programa, em arquivos locais — não enviamos nem guardamos isso em servidor nosso. As chamadas às
+APIs (YouTube, TikTok, Instagram, Facebook) saem direto do computador do usuário para essas
+plataformas. Dados de assinatura (quando houver conta/plano) ficam no banco do provedor de login
+usado pelo app (Supabase), não em servidor próprio do Viraliza AI.</p>
+</section>
+
+<section>
+<h2>Envio temporário para publicar no Instagram e Facebook</h2>
+<p>Essas duas plataformas só aceitam publicar um vídeo a partir de um link público, não recebem o
+arquivo direto. Por isso, só na hora de publicar nessas duas redes, o vídeo escolhido pela própria
+pessoa é enviado por alguns instantes para um espaço de armazenamento na nuvem (Cloudflare R2) e
+apagado de lá assim que a publicação termina. Esse envio é temporário, só para esse fim, e só do
+vídeo que a pessoa decidiu publicar — nenhum outro arquivo do computador é enviado.</p>
 </section>
 
 <section>
 <h2>Com quem os dados são compartilhados</h2>
-<p>Com ninguém. O app não vende, não envia e não compartilha dados com terceiros. Os únicos
-destinos dos dados são os próprios serviços que a pessoa conectou (por exemplo, o YouTube recebe o
-vídeo que ela mandou publicar lá).</p>
+<p>Com ninguém além do necessário para o próprio serviço funcionar. Os destinos dos dados são: a
+rede social que a pessoa escolheu publicar (recebe o vídeo que ela mandou publicar), o
+armazenamento temporário na nuvem usado só para Instagram/Facebook (descrito acima), o processador
+de pagamento (Mercado Pago, só quando há uma assinatura paga) e o provedor de login (Supabase, só
+quando há conta/plano). Não vendemos nem compartilhamos dados com ninguém além disso.</p>
 </section>
 
 <section>
 <h2>Como revogar o acesso</h2>
 <p>A qualquer momento, a pessoa pode desconectar uma conta direto no Viraliza AI, ou revogar o
-acesso do app pela própria plataforma (por exemplo, em
+acesso do app pela própria plataforma: em
 <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>
-para o Google, ou nas configurações de apps conectados do TikTok).</p>
+para o Google (YouTube), nas configurações de apps conectados do TikTok, ou em
+<a href="https://www.facebook.com/settings?tab=business_tools" target="_blank" rel="noopener">facebook.com/settings</a>
+para Instagram e Facebook.</p>
 </section>
 
 <section>
